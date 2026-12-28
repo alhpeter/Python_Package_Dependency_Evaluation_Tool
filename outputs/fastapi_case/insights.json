@@ -1,0 +1,181 @@
+[
+  {
+    "package": "fastapi",
+    "investigative_priority_score": 0.523,
+    "finding": "Dependency exhibits dependency propagation breadth, maintenance staleness, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for fastapi.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.011,
+      "depth": 1,
+      "indegree": 1,
+      "outdegree": 6,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.003,
+        "dependency_propagation": 0.08,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.16
+      }
+    },
+    "triggered_rules": [
+      "PROPAGATION_BREADTH",
+      "STALE_MAINTENANCE",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Dependency Connectivity",
+      "Maintenance Signal",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "h11",
+    "investigative_priority_score": 0.52,
+    "finding": "Dependency exhibits shared upstream convergence, maintenance staleness, maintainer concentration proxy, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for h11.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 1,
+      "indegree": 2,
+      "outdegree": 0,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.08,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "SHARED_UPSTREAM_CONVERGENCE",
+      "STALE_MAINTENANCE",
+      "MAINTAINER_CONCENTRATION",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Structural Exposure",
+      "Maintenance Signal",
+      "Maintainer Concentration",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "typing-inspection",
+    "investigative_priority_score": 0.493,
+    "finding": "Dependency exhibits transitive placement, maintenance staleness, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for typing-inspection.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 1,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.053
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "STALE_MAINTENANCE",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintenance Signal",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "opentelemetry-api",
+    "investigative_priority_score": 0.493,
+    "finding": "Dependency exhibits transitive placement, maintenance staleness, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for opentelemetry-api.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 1,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.053
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "STALE_MAINTENANCE",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintenance Signal",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "pydantic",
+    "investigative_priority_score": 0.472,
+    "finding": "Dependency exhibits dependency propagation breadth, shared upstream convergence, maintenance staleness, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for pydantic.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.022,
+      "depth": 1,
+      "indegree": 2,
+      "outdegree": 2,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.005,
+        "dependency_propagation": 0.08,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.107
+      }
+    },
+    "triggered_rules": [
+      "PROPAGATION_BREADTH",
+      "SHARED_UPSTREAM_CONVERGENCE",
+      "STALE_MAINTENANCE",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Dependency Connectivity",
+      "Structural Exposure",
+      "Maintenance Signal",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  }
+]

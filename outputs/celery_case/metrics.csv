@@ -1,0 +1,12 @@
+package,centrality,indegree,outdegree,depth,stars,last_update_days,maintainer_count
+celery,0.0,1,6,1,10,365,1
+kombu,0.0091,2,2,1,10,365,1
+billiard,0.0,2,0,1,10,365,1
+vine,0.0,3,0,1,10,365,1
+click,0.0,4,0,1,10,365,2
+click-didyoumean,0.0,2,1,1,10,365,1
+click-repl,0.0182,2,2,1,10,365,1
+python-dateutil,0.0,1,1,1,10,365,2
+amqp,0.0,2,0,1,10,365,1
+tzdata,0.0,2,0,1,10,365,1
+prompt_toolkit,0.0,1,0,2,10,365,1

@@ -1,0 +1,169 @@
+[
+  {
+    "package": "matplotlib",
+    "investigative_priority_score": 0.405,
+    "finding": "Dependency exhibits dependency propagation breadth, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for matplotlib.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0208,
+      "depth": 1,
+      "indegree": 1,
+      "outdegree": 6,
+      "stars": 23603,
+      "last_update_days": 0,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.005,
+        "dependency_propagation": 0.08,
+        "maintenance_signal": 0.0,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.16
+      }
+    },
+    "triggered_rules": [
+      "PROPAGATION_BREADTH",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Dependency Connectivity",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "tzdata",
+    "investigative_priority_score": 0.33,
+    "finding": "Dependency exhibits transitive placement, shared upstream convergence, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for tzdata.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 2,
+      "outdegree": 0,
+      "stars": 133,
+      "last_update_days": 21,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.01,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "SHARED_UPSTREAM_CONVERGENCE",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Structural Exposure",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "narwhals",
+    "investigative_priority_score": 0.32,
+    "finding": "Dependency exhibits transitive placement, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for narwhals.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 1789,
+      "last_update_days": 1,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.0,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "fonttools",
+    "investigative_priority_score": 0.32,
+    "finding": "Dependency exhibits transitive placement, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for fonttools.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 5387,
+      "last_update_days": 0,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.0,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "numpy",
+    "investigative_priority_score": 0.24,
+    "finding": "Dependency exhibits shared upstream convergence, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for numpy.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 1,
+      "indegree": 6,
+      "outdegree": 0,
+      "stars": 33795,
+      "last_update_days": 0,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.08,
+        "maintenance_signal": 0.0,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "SHARED_UPSTREAM_CONVERGENCE",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Structural Exposure",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  }
+]

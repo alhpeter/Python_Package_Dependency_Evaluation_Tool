@@ -1,0 +1,7 @@
+{
+  "total_packages_analyzed": 16,
+  "mean_centrality": 0.0036,
+  "mean_depth": 1.6875,
+  "high_priority_dependencies": 5,
+  "max_investigative_score": 0.471
+}

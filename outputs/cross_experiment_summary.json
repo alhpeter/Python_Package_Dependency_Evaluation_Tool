@@ -1,0 +1,74 @@
+[
+  {
+    "experiment": "web",
+    "packages_analyzed": 16,
+    "cards_generated": 5,
+    "max_score": 0.5
+  },
+  {
+    "experiment": "ml",
+    "packages_analyzed": 16,
+    "cards_generated": 5,
+    "max_score": 0.405
+  },
+  {
+    "experiment": "api",
+    "packages_analyzed": 16,
+    "cards_generated": 5,
+    "max_score": 0.471
+  },
+  {
+    "experiment": "airflow_case",
+    "packages_analyzed": 70,
+    "cards_generated": 5,
+    "max_score": 0.707
+  },
+  {
+    "experiment": "celery_case",
+    "packages_analyzed": 11,
+    "cards_generated": 5,
+    "max_score": 0.68
+  },
+  {
+    "experiment": "fastapi_case",
+    "packages_analyzed": 14,
+    "cards_generated": 5,
+    "max_score": 0.523
+  },
+  {
+    "experiment": "flask_case",
+    "packages_analyzed": 9,
+    "cards_generated": 5,
+    "max_score": 0.527
+  },
+  {
+    "experiment": "greatexpectations_case",
+    "packages_analyzed": 29,
+    "cards_generated": 5,
+    "max_score": 0.68
+  },
+  {
+    "experiment": "kedro_case",
+    "packages_analyzed": 29,
+    "cards_generated": 5,
+    "max_score": 0.68
+  },
+  {
+    "experiment": "prefect_case",
+    "packages_analyzed": 43,
+    "cards_generated": 5,
+    "max_score": 0.654
+  },
+  {
+    "experiment": "scrapy_case",
+    "packages_analyzed": 34,
+    "cards_generated": 5,
+    "max_score": 0.654
+  },
+  {
+    "experiment": "streamlit_case",
+    "packages_analyzed": 26,
+    "cards_generated": 5,
+    "max_score": 0.628
+  }
+]

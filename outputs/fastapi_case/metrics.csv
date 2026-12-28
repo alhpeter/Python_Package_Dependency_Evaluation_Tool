@@ -1,0 +1,15 @@
+package,centrality,indegree,outdegree,depth,stars,last_update_days,maintainer_count
+fastapi,0.011,1,6,1,10,365,2
+starlette,0.0,2,2,1,10,365,2
+pydantic,0.022,2,2,1,10,365,2
+typing-extensions,0.0,5,0,1,10,365,2
+anyio,0.0,3,0,1,10,365,2
+uvicorn,0.0055,1,2,1,10,365,2
+h11,0.0,2,0,1,10,365,1
+sniffio,0.0,1,0,1,10,365,2
+idna,0.0,1,0,1,10,365,2
+typing-inspection,0.0,1,1,2,10,365,2
+opentelemetry-api,0.0,1,1,2,10,365,2
+annotated-types,0.0,1,0,2,10,365,2
+pydantic-core,0.0,1,0,2,10,365,2
+click,0.0,1,0,2,10,365,2

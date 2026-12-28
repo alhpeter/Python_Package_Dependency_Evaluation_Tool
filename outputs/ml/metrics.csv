@@ -1,0 +1,17 @@
+package,centrality,indegree,outdegree,depth,stars,last_update_days,maintainer_count
+numpy,0.0,6,0,1,33795,0,1
+pandas,0.0083,1,3,1,50995,0,2
+scikit-learn,0.0167,1,5,1,68783,0,2
+matplotlib,0.0208,1,6,1,23603,0,1
+scipy,0.0,2,1,1,15370,0,2
+python-dateutil,0.0,1,1,2,2651,8,2
+tzdata,0.0,2,0,2,133,21,1
+joblib,0.0083,1,1,2,4432,11,2
+narwhals,0.0,1,0,2,1789,1,1
+threadpoolctl,0.0,1,0,2,441,6,2
+cloudpickle,0.0,1,0,3,1958,39,2
+contourpy,0.0,1,1,2,120,5,2
+cycler,0.0,1,0,2,87,9,2
+fonttools,0.0,1,0,2,5387,0,1
+kiwisolver,0.0,1,0,2,790,58,2
+packaging,0.0,1,0,2,771,2,2

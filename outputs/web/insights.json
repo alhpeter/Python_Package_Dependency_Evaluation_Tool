@@ -1,0 +1,171 @@
+[
+  {
+    "package": "blinker",
+    "investigative_priority_score": 0.5,
+    "finding": "Dependency exhibits transitive placement, maintenance staleness, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for blinker.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 2123,
+      "last_update_days": 404,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "STALE_MAINTENANCE",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintenance Signal",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "lazy-importer",
+    "investigative_priority_score": 0.44,
+    "finding": "Dependency exhibits transitive placement, maintenance staleness, low ecosystem visibility.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for lazy-importer.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 3,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 10,
+      "last_update_days": 365,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.1,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "STALE_MAINTENANCE",
+      "LOW_ECOSYSTEM_VISIBILITY"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintenance Signal",
+      "Ecosystem Visibility"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "itsdangerous",
+    "investigative_priority_score": 0.34,
+    "finding": "Dependency exhibits transitive placement, maintenance staleness.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for itsdangerous.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 3148,
+      "last_update_days": 561,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.18,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "STALE_MAINTENANCE"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintenance Signal"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "certifi",
+    "investigative_priority_score": 0.323,
+    "finding": "Dependency exhibits transitive placement, maintainer concentration proxy.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for certifi.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 1,
+      "outdegree": 0,
+      "stars": 1044,
+      "last_update_days": 6,
+      "maintainer_count": 1,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.003,
+        "maintainer_concentration": 0.16,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "MAINTAINER_CONCENTRATION"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Maintainer Concentration"
+    ],
+    "confidence": "moderate"
+  },
+  {
+    "package": "markupsafe",
+    "investigative_priority_score": 0.202,
+    "finding": "Dependency exhibits transitive placement, shared upstream convergence.",
+    "rationale": "Combined structural and metadata indicators suggest elevated investigative attention for markupsafe.",
+    "recommended_question": "Should this dependency be buffered, substituted, or explicitly monitored?",
+    "evidence": {
+      "centrality": 0.0,
+      "depth": 2,
+      "indegree": 3,
+      "outdegree": 0,
+      "stars": 708,
+      "last_update_days": 86,
+      "maintainer_count": 2,
+      "score_components": {
+        "structural_influence": 0.0,
+        "dependency_propagation": 0.16,
+        "maintenance_signal": 0.042,
+        "maintainer_concentration": 0.0,
+        "ecosystem_visibility": 0.0,
+        "connectivity": 0.0
+      }
+    },
+    "triggered_rules": [
+      "TRANSITIVE_DEPENDENCY",
+      "SHARED_UPSTREAM_CONVERGENCE"
+    ],
+    "investigation_profile": [
+      "Propagation Exposure",
+      "Structural Exposure"
+    ],
+    "confidence": "moderate"
+  }
+]

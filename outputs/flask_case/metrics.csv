@@ -1,0 +1,10 @@
+package,centrality,indegree,outdegree,depth,stars,last_update_days,maintainer_count
+flask,0.0278,1,6,1,10,365,2
+werkzeug,0.0,1,1,1,10,365,2
+jinja2,0.0,2,1,1,10,365,2
+itsdangerous,0.0,2,0,1,10,365,2
+click,0.0,2,0,1,10,365,2
+blinker,0.0,2,0,1,10,365,1
+markupsafe,0.0,4,0,1,10,365,2
+importlib-metadata,0.0278,1,1,2,10,365,2
+lazy-importer,0.0,1,0,3,10,365,2
